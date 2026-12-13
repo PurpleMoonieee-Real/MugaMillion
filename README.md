@@ -39,7 +39,7 @@ It features questions about Sammy's content, Geometry Dash, music, channel histo
 
 This is an unofficial, fan-made project. It is not affiliated with, endorsed by, or sponsored by KingSammelot.
 
-## PLAY [HERE]().
+## PLAY [HERE](https://purplemoonieee-real.github.io/MugaMillion/).
 
 
 ## 💜 Credits
